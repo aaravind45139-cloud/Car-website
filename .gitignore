@@ -1,0 +1,13 @@
+# Raw source footage & intermediate archives (converted into assets/frames/)
+*.zip
+*.mp4
+e1.png
+e2.png
+k1.png
+k2.png
+k3.png
+k4.png
+
+# OS / Editor
+.DS_Store
+Thumbs.db
